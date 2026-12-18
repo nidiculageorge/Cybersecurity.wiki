@@ -6,6 +6,10 @@ https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascrip
 
 <b>spide</b>
 
+"><script>alert(22)</script>//
+
+" onload=alert(3)
+
 ';alert(22);//
 
 <script>alert(22)</script>
