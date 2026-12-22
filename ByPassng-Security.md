@@ -6,3 +6,5 @@ https://www.udemy.com/course/learn-bug-bounty-hunting-web-security-testing-from-
 
 https://google.com&apos;);alert(44);//');
 
+<bla onfocus="alert(2)" tabindex="1">spider</bla>
+
