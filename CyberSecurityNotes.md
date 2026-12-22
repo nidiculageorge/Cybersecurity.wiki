@@ -15,3 +15,9 @@ https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascrip
 <script>alert(22)</script>
 
 '${alert(22)}
+
+***
+
+***
+
+x = 'someone\'s name'
