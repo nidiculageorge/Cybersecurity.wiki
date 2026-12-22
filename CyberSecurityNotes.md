@@ -16,8 +16,6 @@ https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascrip
 
 '${alert(22)}
 
-***
-
 x = 'someone\\'s name'
 
 \';alert(22);//
